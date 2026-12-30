@@ -1,0 +1,8 @@
+{
+  "description": "一个近实时显示微信开发者工具操作画面的可视化窗口，让用户看到助手正在电脑上如何操作。",
+  "entry": "client/dist/index.html",
+  "name": "开发者工具可视化窗口",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "kai-fa-zhe-gong-ju-ke-shi-hua-chuang-kou"
+}
